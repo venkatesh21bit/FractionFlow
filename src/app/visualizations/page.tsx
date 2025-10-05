@@ -31,10 +31,6 @@ export default function VisualizationsPage() {
     setCurrentFraction(customFraction);
   };
 
-  const VisualizationComponent = visualizationTypes.find(
-    v => v.type === selectedVisualization
-  )?.component || PieChart;
-
   return (
     <div className="space-y-8 bg-white min-h-screen py-8">
       {/* Header */}
